@@ -13,7 +13,7 @@
 - **Which best describes you?** Builder or Creator
 - **Full name:** Shanova
 - **Email:** shanovabeauty@gmail.com
-- **X handle:** [YOUR X HANDLE, e.g. @yourhandle — fill in; X login email is shanovabeauty@gmail.com, but the handle is the @name on the X profile, not the email]
+- **X handle:** @ShanovaNovak
 - **GitHub profile:** https://github.com/Shanova0522
 - **Link to your work:** https://github.com/Shanova0522/proxy-443-check
 
@@ -44,5 +44,5 @@
 - [x] Repo published at https://github.com/Shanova0522/proxy-443-check (2026-12-07, commit c5e72760, 8 files, verified by reading back from GitHub)
 - [ ] README renders, `python3 -m unittest discover -s tests` passes on your PC
 - [ ] Run it once against a real proxy (or `--no-proxy`) and confirm the verdict makes sense
-- [ ] Name / email / X handle filled in above — all real, nothing invented (GitHub username Shanova0522 already filled in)
+- [x] Name / email / X handle filled in above — Shanova / shanovabeauty@gmail.com / @ShanovaNovak, GitHub Shanova0522
 - [ ] You are signed in to the Grok account you want Ultra on before you hit submit
