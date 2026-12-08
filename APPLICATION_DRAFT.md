@@ -1,17 +1,13 @@
-# Grok for Builders — application draft (DO NOT SUBMIT yet)
+# Grok for Builders — application draft (SUBMITTED 2026-12-07 09:10 EST)
 
-> Status: **draft only, not submitted.** Fill in the placeholders,
-> publish the repo to GitHub first, then submit at
-> https://grok.com/builders after signing in to Grok.
-> Approval is **not guaranteed**; Grok has not published how long
-> Ultra lasts, how many builders are accepted, or the exact
-> selection criteria. Do not invent a name, email, X handle,
-> GitHub username, or project history.
+> Status: **SUBMITTED.** Confirmation popup: "Thanks for applying" / "We'll reach out at shanovabeauty@gmail.com if it's a fit." URL: https://grok.com/builders?apply=true. No confirmation email was mentioned.
+> Submitted via the user's device browser, signed in as X @ShanovaNovak (shanovabeauty@gmail.com), no password/code needed.
+> Two form differences, both decided by the form itself: (1) Full name was pre-filled and locked by Grok as "Shanova Novak" — not "Shanova" — and email was also locked; (2) the form had NO long-text project description field and NO "Why I want Grok Ultra" field, so the project was submitted only via Link 1. Approval is **not guaranteed**; Grok has not published how long Ultra lasts, how many builders are accepted, or the exact selection criteria.
 
 ## Identity
 
 - **Which best describes you?** Builder or Creator
-- **Full name:** Shanova
+- **Full name:** Shanova Novak (as pre-filled and locked by Grok from the X account; "Shanova" is the short name the user gave)
 - **Email:** shanovabeauty@gmail.com
 - **X handle:** @ShanovaNovak
 - **GitHub profile:** https://github.com/Shanova0522
@@ -44,5 +40,6 @@
 - [x] Repo published at https://github.com/Shanova0522/proxy-443-check (2026-12-07, commit c5e72760, 8 files, verified by reading back from GitHub)
 - [ ] README renders, `python3 -m unittest discover -s tests` passes on your PC
 - [ ] Run it once against a real proxy (or `--no-proxy`) and confirm the verdict makes sense
-- [x] Name / email / X handle filled in above — Shanova / shanovabeauty@gmail.com / @ShanovaNovak, GitHub Shanova0522
+- [x] Name / email / X handle filled in above — Shanova Novak / shanovabeauty@gmail.com / @ShanovaNovak, GitHub Shanova0522
+- [x] Submitted 2026-12-07 09:10 EST at https://grok.com/builders?apply=true — "Thanks for applying", "We'll reach out at shanovabeauty@gmail.com if it's a fit."
 - [ ] You are signed in to the Grok account you want Ultra on before you hit submit
